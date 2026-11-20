@@ -170,7 +170,7 @@ const COMMITTEE_DATA = [
   { group: 'Divisi Perlombaan', icon: 'fa-trophy', subs: [{ name: '', members: [
     { n: 'Nabila Armita Rusdi', k: 'XI-C', r: 'Koordinator', i: 'fa-trophy' },
     { n: 'Naufal Rizki Angkasa', k: 'XI-D', r: 'Anggota', i: 'fa-medal' },
-    { n: 'Gerald Mora Chrisfan Doli', k: 'XI-D', r: 'Anggota', i: 'fa-medal' },
+    { n: 'Gerald Mora Chrisvandoli', k: 'XI-D', r: 'Anggota', i: 'fa-medal' },
     { n: 'Karina Dwi Aulia', k: 'XI-D', r: 'Anggota', i: 'fa-medal' } ] }] },
   { group: 'Divisi PDD (Publikasi, Dekorasi, & Dokumentasi)', icon: 'fa-camera', subs: [{ name: '', members: [
     { n: 'Tsamara Ufairah Azka', k: 'XI-F', r: 'Koordinator', i: 'fa-camera' },
